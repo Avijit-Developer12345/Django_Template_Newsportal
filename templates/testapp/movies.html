@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Moviee info</title>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <link rel="stylesheet" href="{% static 'css/base.css' %}" >
+</head>
+<body>
+    <h1>{{head_msg}}</h1>
+<ul>
+    <li>{{sub_msg}}</li>
+    <li>{{sub_msg2}}</li>
+    <li>{{sub_msg3}}</li>
+</ul>
+{% if type == 'Movies' %}
+<img src="{% static 'images/moviee1.jpg' %}">
+<img src="{% static 'images/movie2.jpg' %}">
+<img src="{% static 'images/movie3.jpg' %}">
+{% elif type == 'Sport' %}
+<img src="{% static 'images/sport1.jpg' %}">
+<img src="{% static 'images/sports2.jpg' %}">
+<img src="{% static 'images/sports3.jpg' %}">
+{% elif type == 'Politics' %}
+<img src="{% static 'images/politics1.jpg' %}">
+<img src="{% static 'images/politics2.jpg' %}">
+<img src="{% static 'images/politics3.webp' %}">
+{% endif %}
+</body>
+</html>
